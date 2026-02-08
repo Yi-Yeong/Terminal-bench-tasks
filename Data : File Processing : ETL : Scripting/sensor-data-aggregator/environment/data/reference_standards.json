@@ -1,0 +1,23 @@
+{
+  "anomaly_thresholds": {
+    "spike_percentage": 0.30,
+    "flatline_count": 10,
+    "drift_percentage": 0.15,
+    "correlation_temp_high": 30,
+    "correlation_humidity_high_limit": 70,
+    "correlation_temp_low": 10,
+    "correlation_humidity_low_limit": 30
+  },
+  "quality_thresholds": {
+    "healthy_min": 95,
+    "degraded_min": 80,
+    "location_quality_min": 80
+  },
+  "severity_levels": {
+    "SPIKE_ANOMALY": "HIGH",
+    "FLATLINE_ANOMALY": "CRITICAL",
+    "CORRELATION_ANOMALY": "MEDIUM",
+    "DRIFT_ANOMALY": "HIGH"
+  },
+  "data_gap_threshold_minutes": 30
+}

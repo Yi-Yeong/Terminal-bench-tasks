@@ -1,0 +1,30 @@
+{
+    "run_id": "2025-12-03__17-37-27",
+    "uuid": "c3f9f580-304c-4b50-bbb1-8d72d507121b",
+    "dataset_path": "/Users/hongminlim/Desktop/EBIT/Works",
+    "dataset_name": null,
+    "dataset_version": null,
+    "output_path": "/Users/hongminlim/Desktop/EBIT/Works/sensor-data-aggregator/runs",
+    "agent_name": "oracle",
+    "no_rebuild": false,
+    "cleanup": true,
+    "log_level": 20,
+    "task_ids": [
+        "sensor-data-aggregator"
+    ],
+    "exclude_task_ids": null,
+    "n_tasks": null,
+    "n_concurrent_trials": 4,
+    "n_attempts": 1,
+    "dataset_size": 1,
+    "accuracy": 1.0,
+    "model_name": "Oracle",
+    "start_time": "2025-12-03T08:37:27.760862+00:00",
+    "end_time": "2025-12-03T08:37:41.470842+00:00",
+    "commit_hash": "unknown",
+    "username": "hongminlim",
+    "s3_bucket": null,
+    "agent_kwargs": null,
+    "pass_at_k": {},
+    "resumed_at": null
+}

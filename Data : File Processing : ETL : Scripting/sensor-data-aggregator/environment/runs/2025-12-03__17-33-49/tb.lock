@@ -1,0 +1,55 @@
+{
+    "lockfile_version": "1.0",
+    "created_at": "2025-12-03T17:33:49.842361+09:00",
+    "invocation": {
+        "command": "tb",
+        "args": [
+            "run",
+            "--task-id",
+            "sensor-data-aggregator",
+            "--dataset-path",
+            "/Users/hongminlim/Desktop/EBIT/Works",
+            "--n-attempts",
+            "1"
+        ]
+    },
+    "harness": {
+        "package": "terminal-bench",
+        "version": "0.2.18",
+        "is_editable_installation": false
+    },
+    "agent": {
+        "name": "oracle",
+        "import_path": "terminal_bench.agents.oracle_agent:OracleAgent",
+        "model_name": "Oracle",
+        "extra_kwargs": {
+            "no_rebuild": false
+        }
+    },
+    "run_config": {
+        "log_level": "info",
+        "livestream": false,
+        "n_concurrent_trials": 4,
+        "n_attempts": 1,
+        "no_rebuild": false,
+        "cleanup": true,
+        "global_timeout_multiplier": 1.0,
+        "global_agent_timeout_sec": null,
+        "global_test_timeout_sec": null
+    },
+    "dataset": {
+        "name": null,
+        "version": null,
+        "local_path": "/Users/hongminlim/Desktop/EBIT/Works",
+        "task_ids": [
+            "sensor-data-aggregator"
+        ],
+        "registry_url": null,
+        "local_registry_path": null
+    },
+    "local_config": {
+        "output_path": "runs",
+        "run_id": "2025-12-03__17-33-49",
+        "upload_results": false
+    }
+}

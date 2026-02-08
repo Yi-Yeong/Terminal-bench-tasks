@@ -1,0 +1,123 @@
+{
+  "sensors": {
+    "TEMP_001": {
+      "type": "TEMPERATURE",
+      "location": "FLOOR_1",
+      "calibration_offset": -0.5,
+      "valid_range": {"min": -10, "max": 45},
+      "installed_date": "2023-01-15"
+    },
+    "TEMP_002": {
+      "type": "TEMPERATURE",
+      "location": "FLOOR_2",
+      "calibration_offset": 0.2,
+      "valid_range": {"min": -10, "max": 45},
+      "installed_date": "2023-02-20"
+    },
+    "TEMP_003": {
+      "type": "TEMPERATURE",
+      "location": "FLOOR_3",
+      "calibration_offset": 0.0,
+      "valid_range": {"min": -10, "max": 45},
+      "installed_date": "2023-03-10"
+    },
+    "TEMP_004": {
+      "type": "TEMPERATURE",
+      "location": "FLOOR_1",
+      "calibration_offset": -0.3,
+      "valid_range": {"min": -10, "max": 45},
+      "installed_date": "2023-06-01"
+    },
+    "TEMP_ROOF": {
+      "type": "TEMPERATURE",
+      "location": "ROOFTOP",
+      "calibration_offset": 0.5,
+      "valid_range": {"min": -20, "max": 50},
+      "installed_date": "2023-01-15"
+    },
+    "TEMP_BASE": {
+      "type": "TEMPERATURE",
+      "location": "BASEMENT",
+      "calibration_offset": -0.2,
+      "valid_range": {"min": 5, "max": 30},
+      "installed_date": "2023-01-15"
+    },
+    "HUM_001": {
+      "type": "HUMIDITY",
+      "location": "FLOOR_1",
+      "calibration_offset": 1.0,
+      "valid_range": {"min": 20, "max": 80},
+      "installed_date": "2023-01-15"
+    },
+    "HUM_002": {
+      "type": "HUMIDITY",
+      "location": "FLOOR_3",
+      "calibration_offset": 0.0,
+      "valid_range": {"min": 20, "max": 80},
+      "installed_date": "2023-03-10"
+    },
+    "HUM_003": {
+      "type": "HUMIDITY",
+      "location": "BASEMENT",
+      "calibration_offset": -0.5,
+      "valid_range": {"min": 30, "max": 70},
+      "installed_date": "2023-01-15"
+    },
+    "HUM_ROOF": {
+      "type": "HUMIDITY",
+      "location": "ROOFTOP",
+      "calibration_offset": 0.0,
+      "valid_range": {"min": 10, "max": 90},
+      "installed_date": "2023-01-15"
+    },
+    "ENERGY_001": {
+      "type": "ENERGY",
+      "location": "FLOOR_1",
+      "calibration_offset": 0.0,
+      "valid_range": {"min": 0, "max": 1000},
+      "installed_date": "2023-01-15"
+    },
+    "ENERGY_002": {
+      "type": "ENERGY",
+      "location": "FLOOR_2",
+      "calibration_offset": 0.0,
+      "valid_range": {"min": 0, "max": 1000},
+      "installed_date": "2023-02-20"
+    },
+    "CO2_001": {
+      "type": "CO2",
+      "location": "FLOOR_1",
+      "calibration_offset": 0.0,
+      "valid_range": {"min": 350, "max": 1500},
+      "installed_date": "2023-04-01"
+    },
+    "CO2_002": {
+      "type": "CO2",
+      "location": "FLOOR_2",
+      "calibration_offset": 5.0,
+      "valid_range": {"min": 350, "max": 1500},
+      "installed_date": "2023-04-01"
+    },
+    "LIGHT_001": {
+      "type": "LIGHT",
+      "location": "FLOOR_2",
+      "calibration_offset": 0.0,
+      "valid_range": {"min": 0, "max": 2000},
+      "installed_date": "2023-05-15"
+    },
+    "LIGHT_002": {
+      "type": "LIGHT",
+      "location": "FLOOR_3",
+      "calibration_offset": -10.0,
+      "valid_range": {"min": 0, "max": 2000},
+      "installed_date": "2023-05-15"
+    }
+  },
+  "location_timezone": {
+    "FLOOR_1": "Asia/Seoul",
+    "FLOOR_2": "Asia/Seoul",
+    "FLOOR_3": "Asia/Seoul",
+    "BASEMENT": "Asia/Seoul",
+    "ROOFTOP": "UTC"
+  }
+}
